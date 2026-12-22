@@ -1,5 +1,9 @@
 # 家庭調解整理助理｜數位員工 Skill（AI 劇場 F39）
 
+**家庭溝通 AI：把氣話整理成需求，比對兩張清單找出共同點，不判對錯。**
+
+*AI family-mediation note taker: rewrites angry words as needs and compares two lists for common ground. It does not judge, and shares no one's words without consent. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F39《只有一項重疊》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
